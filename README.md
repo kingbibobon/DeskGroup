@@ -3,8 +3,6 @@
 GNOME/Android-style app groups for the Windows 10/11 desktop, written in Rust.
 Each group is a real desktop shortcut that opens a real folder, so Windows handles the files inside.
 
-> Status: this code has not yet been compiled or tested on Windows.
-
 ## Features
 - Desktop group icons with a translucent 2×2 preview, aligned to the desktop grid
 - Single click opens a group; items inside behave as in File Explorer
